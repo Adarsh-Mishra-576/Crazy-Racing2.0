@@ -1,0 +1,11 @@
+{
+  "name": "Crazy Racing 2.0",
+  "short_name": "CrazyRacing2",
+  "version": "2.0.0",
+  "numberPlate": "H4X",
+  "engine": "Unity 6 URP WebGL",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#020617",
+  "background_color": "#020617"
+}

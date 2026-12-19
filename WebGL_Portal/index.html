@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Crazy Racing 2.0</title>
+  <meta name="description" content="Crazy Racing 2.0 - High-speed 3D highway racing built for Unity WebGL & CrazyGames." />
+  <meta name="theme-color" content="#020617" />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="manifest" href="./config.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@600;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-badge">CR</div>
+      <div>
+        <h1>CRAZY RACING 2.0</h1>
+        <span class="sub">Unity 6 URP WebGL Edition</span>
+      </div>
+    </div>
+    <div class="plate-badge">PLATE: H4X</div>
+  </header>
+
+  <main class="container">
+    <div class="game-frame" id="gameContainer">
+      <canvas id="unity-canvas" tabindex="-1"></canvas>
+      <div class="overlay" id="loadingOverlay">
+        <h2>CRAZY RACING 2.0</h2>
+        <p>Unity 6 WebGL Ready Shell — Drop your compiled <code>Build/</code> files here to launch.</p>
+        <div class="progress-wrap">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+        <div class="status-text" id="statusText">Waiting for Unity Build...</div>
+        <div class="actions">
+          <button id="fullscreenBtn" class="btn">Fullscreen</button>
+          <button id="demoHudBtn" class="btn btn-outline">Test Speed HUD</button>
+        </div>
+      </div>
+
+      <div class="hud hidden" id="demoHud">
+        <div class="hud-box"><span id="hudSpeed">0</span> <small>KM/H</small></div>
+        <div class="hud-box nitro">NITRO <span id="hudNitro">100%</span></div>
+      </div>
+    </div>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Controls</h3>
+        <ul class="controls-list">
+          <li><kbd>W / ↑</kbd> Accelerate</li>
+          <li><kbd>S / ↓</kbd> Brake / Reverse</li>
+          <li><kbd>A D / ← →</kbd> Steer</li>
+          <li><kbd>Space</kbd> Handbrake</li>
+          <li><kbd>F</kbd> Nitro Boost</li>
+          <li><kbd>C</kbd> Camera View</li>
+          <li><kbd>ESC</kbd> Restart</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>CrazyGames WebGL Specs</h3>
+        <ul class="specs-list">
+          <li><strong>Engine:</strong> Unity 6 (Universal Render Pipeline)</li>
+          <li><strong>Number Plate:</strong> <code>H4X</code> (Dynamic TextMeshPro)</li>
+          <li><strong>Compression:</strong> Brotli + Decompression Fallback</li>
+          <li><strong>Target FPS:</strong> 60 FPS (Desktop &amp; Mobile Web)</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    &copy; 2026 Crazy Racing 2.0. Ready for CrazyGames WebGL Deployment.
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
